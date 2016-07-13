@@ -12,5 +12,10 @@
 `['c', 'e']`  
   
 ### attempting to install scikit-image, for data augmentation.
-Currently working with skimage dev
+Currently working with skimage dev, works in cpu anaconda and spyder app:
 
+`import skimage`  
+`from skimage transform as tf`  
+`a = scipy.misc.imread('Firefox_wallpaper.png', mode='L')`  
+`b = tf.rotate('a', 20.0)`  
+`scipy.misc.imshow(b)`  
