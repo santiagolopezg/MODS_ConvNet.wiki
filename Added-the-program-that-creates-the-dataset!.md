@@ -10,4 +10,7 @@
 **`>>> current_data = [w[i] for i in z]`**  
 `>>> current data`  
 `['c', 'e']`  
+  
+ ### attempting to install scikit-image, for data augmentation.
+Currently working with skimage dev
 
