@@ -1,4 +1,4 @@
-##Day 1
+##12.07.2016
 
 ### Global project objectives:
 * Automatize digitalization of MODS for diagnostics
