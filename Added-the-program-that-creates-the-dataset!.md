@@ -11,6 +11,6 @@
 `>>> current data`  
 `['c', 'e']`  
   
- ### attempting to install scikit-image, for data augmentation.
+### attempting to install scikit-image, for data augmentation.
 Currently working with skimage dev
 
