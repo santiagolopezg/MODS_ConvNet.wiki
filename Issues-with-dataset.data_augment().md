@@ -5,4 +5,5 @@ There are a few things that we'll be trying to solve this issue, and free memory
 * use h5py to save data augmented files;
 * figure out where we might be saving intermediate lists that occupy space on RAM;
 * bypass creating useless lists;
-* ???
+
+So, I think that for the time being, we'll work with the dataset output from Djoin(). It makes sense, since we'll be working in Keras, which has its own preprocessing and data augmentation tools. We might look into what the issue is with aug() and data_augment() further down the line, but we'll leave it at that for the moment.
