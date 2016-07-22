@@ -74,3 +74,9 @@ That should probably fix it. Credit for the above is due to [Darren at stackover
 At the moment, I'm also trying to figure out how to connect via SSH to my computer at the lab, but I can't seem to get through, probably due to the proxy set up back there. I will look into this as well.   
    
 So yeah, that's about it, for now!      
+       
+      
+## July 22nd, 2016 - Debugged code for dataset, added comments; now debugging code for ConvNet
+
+So, there were a few pretty dumb mistakes with the dataset code. I hadn't realised earlier, and thankfully we caught them on time.       
+I am currently debugging the code for the ConvNet. We've basically decided to have Keras perform data augmentation at the moment that it selects a mini-batch. To achieve this, we're using the `ImageDataGenerator()` class, which "[generates mini batches with real-time data augmentation](https://github.com/fchollet/keras/blob/master/keras/preprocessing/image.py)".     
