@@ -1,3 +1,18 @@
+##12.07.2016
+
+### Global project objectives:
+* Automatize digitalization of MODS for diagnostics
+* Develop an algorithm to recognise early growth patterns
+
+### remove various elements from a list 'a', if present in list 'b':  
+`>>> a = [1, 2, 3, 4, 5, 6, 7, 8]`  
+`>>> b = [2, 4, 6, 7]`  
+**`>>> a = [i for i in a if i not in b]`**  
+`>>> a`  
+`[1, 3, 5, 8]`  
+This works to remove various elements that are common to two lists. Removing various elements by index is done differently.
+
+
 ##July 13th, 2016
 
 ### Added today:
@@ -22,7 +37,7 @@ Currently working with skimage dev, works in cpu anaconda and spyder app:
    
 
     
-### July 15, 2016 - Issues with dataset.data_augment()
+## July 15, 2016 - Issues with dataset.data_augment()
 
 So apparently, calling dataset.data_augment() for data augmentation by left-right, top-down and angle rotation causes the RAM saturate. We think that the issue might be that we're using .pkl instead of h5py or other files to save the datasets. At the moment, we've only managed to create datasets with 90 degree rotations of the image, a feat which manages to occupy both 70% of the RAM and around 42 gb of memory. Scaling up the dataset is definitely challenging.
 There are a few things that we'll be trying to solve this issue, and free memory:
@@ -34,7 +49,7 @@ So, I think that for the time being, we'll work with the dataset output from Djo
 
        
      
-### July 21st, 2016 - Corrected a few issues with code to create dataset
+## July 21st, 2016 - Corrected a few issues with code to create dataset
 
 So, there were a few things wrong in our first implementation of the code to create cross-validation datasets. I figured out how to correct them, and hopefully that's all that is needed on that side of things.
 I'm currently debugging the ConvNet implementation. I hope to get it done soon, so we can get the hyper parameter search under way.     
