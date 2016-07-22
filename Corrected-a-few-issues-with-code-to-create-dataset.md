@@ -17,4 +17,6 @@ This changes your default image viewers to Preview. Then, you can try the follow
 `os.unlink(fname)`     
 `if status != 0:`     
 `raise RuntimeError('Could not execute image viewer.')`     
-That should probably fix it. Credit for the above is due to [Darren at stackoverflow](http://stackoverflow.com/questions/34645512/scipy-imshow-conflict-with-el-capitan-sip-and-var-folders/34646093#34646093).    So yeah, that's about it, for now!
+That should probably fix it. Credit for the above is due to [Darren at stackoverflow](http://stackoverflow.com/questions/34645512/scipy-imshow-conflict-with-el-capitan-sip-and-var-folders/34646093#34646093).            
+    
+So yeah, that's about it, for now!
