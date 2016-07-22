@@ -20,4 +20,6 @@ This changes your default image viewers to Preview. Then, you can try the follow
 `raise RuntimeError('Could not execute image viewer.')`     
 That should probably fix it. Credit for the above is due to [Darren at stackoverflow](http://stackoverflow.com/questions/34645512/scipy-imshow-conflict-with-el-capitan-sip-and-var-folders/34646093#34646093).            
     
+At the moment, I'm also trying to figure out how to connect via SSH to my computer at the lab, but I can't seem to get through, probably due to the proxy set up back there. I will look into this as well.   
+   
 So yeah, that's about it, for now!
