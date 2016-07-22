@@ -2,6 +2,7 @@
 
 So, there were a few things wrong in our first implementation of the code to create cross-validation datasets. I figured out how to correct them, and hopefully that's all that is needed on that side of things.
 I'm currently debugging the ConvNet implementation. I hope to get it done soon, so we can get the hyper parameter search under way.     
+    
 A few things for Mac users:     
 * If you're trying to use the `scipy.misc.imshow()` feature, to visualise a temp file generated from an array, you're probably going to end up with either `RuntimeError: "Error saving temporary image data."` or `RuntimeError 'Could not execute image viewer.'` In both of these cases, it seems to happen because the default image viewer is "see", whereas on most Macs, it's Preview. Therefore, you might want to try this:    
 `export SCIPY_PIL_IMAGE_VIEWER=/Applications/Preview.app/Contents/MacOS/Preview`    
