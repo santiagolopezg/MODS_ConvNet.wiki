@@ -40,8 +40,11 @@ For the record, the recurrent error I get is actually twofold:
     `'or (x, y). Found: ' + str(generator_output))`     
      
 `Exception: output of generator should be a tuple (x, y, sample_weight) or (x, y). Found: None`     
+      
+        
+I'm fixing a few things that were wrong, and also adding the datasets I've been using for debugging. They each contain different samples of 9 positive and 9 negative images, split into 12:6 training-validation.
 
-       
+  
 ## July 22nd, 2016 - Debugged code for dataset, added comments; now debugging code for ConvNet
 
 So, there were a few pretty dumb mistakes with the dataset code. I hadn't realised earlier, and thankfully we caught them on time.       
