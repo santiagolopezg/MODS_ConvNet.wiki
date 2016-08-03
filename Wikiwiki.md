@@ -11,7 +11,8 @@ This made apparent that the issue was with the y_train being passed into the gen
 `Y_train = np_utils.to_categorical(y_train, nb_classes)`     
 `Y_test = np_utils.to_categorical(y_test, nb_classes)`        
        
-So what I was passing as a list had to be a matrix, or I figured, a np.array. This may well have been specified somewhere else, but I had somehow missed it.
+So what I was passing as a list had to be a matrix, or I figured, a np.array. This may well have been specified somewhere else, but I had somehow missed it.        
+I also found [useful info on data augmentation using ImageDataGenerator](http://machinelearningmastery.com/image-augmentation-deep-learning-keras/)
       
 ## August 2nd, 2016 - Trying to figure out what the error is      
       
