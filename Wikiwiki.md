@@ -1,3 +1,12 @@
+## August 4nd, 2016 - Code is almost ready for hyperparameter optimisation        
+      
+It seems as though we've managed to work through most of the bugs in the code. Today, I had a few issues with saving the model, its weights, and the metrics used to evaluate performance. It's been solved, but I'm pretty sure that we'll be facing memory allocation issues.       
+I would like to find a way of performing hyperparameter optimisation, using scikit-learn's `GridSearchCV` method, while also using Keras' `ImageDataGenerator.flow()` method to generate more training data. I briefly tried to fool around with it but couldn't get it to work. I'll also look into this later on.       
+I also found a cool way of [visualising filters with Keras](https://blog.keras.io/how-convolutional-neural-networks-see-the-world.html). It's also a very interesting read, although I frankly understand very little of it.        
+       
+I think what I'll do is actually perform broad hyperparam' search without data augmentation (uniquely using GridSearchCV) to get a sense of which way to look, and then really fine tune the model and the hyperparameters with data augmentation (using Keras' ImageDataGenerator). This, at least until I can figure out how to use them both at the same time.      
+
+
 ## August 3nd, 2016 - Figured out the error!       
          
 So apparently, both the data and the labels have to be numpy arrrays... that was pretty dumb. Hint was here:      
@@ -12,7 +21,7 @@ This made apparent that the issue was with the y_train being passed into the gen
 `Y_test = np_utils.to_categorical(y_test, nb_classes)`        
        
 So what I was passing as a list had to be a matrix, or I figured, a np.array. This may well have been specified somewhere else, but I had somehow missed it.        
-I also found [useful info on data augmentation using ImageDataGenerator](http://machinelearningmastery.com/image-augmentation-deep-learning-keras/)
+I also found [useful info on data augmentation using ImageDataGenerator.](http://machinelearningmastery.com/image-augmentation-deep-learning-keras/)
       
 ## August 2nd, 2016 - Trying to figure out what the error is      
       
