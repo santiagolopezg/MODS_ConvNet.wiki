@@ -1,3 +1,18 @@
+## August 17th, 2016 - running out of memory        
+      
+Have got the code up and running, and after 8 epochs of training (and about 5% of GPU usage), am getting the following error:     
+`MemoryError: Error allocating 7216312320 bytes of device memory (out of memory).`     
+`Apply node that caused the error: GpuElemwise{sub,no_inplace}(GpuElemwise{Add}[(0, 0)].0, GpuReshape{4}.0)`     
+`Toposort index: 112`     
+`Inputs types: [CudaNdarrayType(float32, 4D), CudaNdarrayType(float32, (True, True, True, False))]`     
+`Inputs shapes: [(2380, 16, 252, 188), (1, 1, 1, 188)]`     
+`Inputs strides: [(758016, 47376, 188, 1), (0, 0, 0, 1)]`     
+`Inputs values: ['not shown', 'not shown']`     
+`Outputs clients: [[GpuElemwise{Composite{(i0 + sqr(i1))},no_inplace}(CudaNdarrayConstant{[[[[  9.99999997e-07]]]]}, GpuElemwise{sub,no_inplace}.0), GpuElemwise{Composite{((i0 * Switch(i1, (i2 / i3), (i4 / i5))) + i6)}}[(0, 2)](GpuReshape{4}.0, GpuFromHost.0, GpuElemwise{sub,no_inplace}.0, GpuElemwise{Composite{(i0 + sqrt(i1))}}[(0, 1)].0, GpuElemwise{Sub}[(0, 0)].0, GpuElemwise{add,no_inplace}.0, GpuReshape{4}.0)]]`     
+So it seems that I'm running out of memory. However, this does not seem to be an issue during the first 7 epochs, which is strange, as the program uses consistently the same amount of memory during this time.
+
+
+
 ## August 4nd, 2016 - Code is almost ready for hyperparameter optimisation        
       
 It seems as though we've managed to work through most of the bugs in the code. Today, I had a few issues with saving the model, its weights, and the metrics used to evaluate performance. It's been solved, but I'm pretty sure that we'll be facing memory allocation issues.       
