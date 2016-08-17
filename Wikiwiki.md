@@ -9,7 +9,12 @@ Have got the code up and running, and after 8 epochs of training (and about 5% o
 `Inputs strides: [(758016, 47376, 188, 1), (0, 0, 0, 1)]`     
 `Inputs values: ['not shown', 'not shown']`     
 `Outputs clients: [[GpuElemwise{Composite{(i0 + sqr(i1))},no_inplace}(CudaNdarrayConstant{[[[[  9.99999997e-07]]]]}, GpuElemwise{sub,no_inplace}.0), GpuElemwise{Composite{((i0 * Switch(i1, (i2 / i3), (i4 / i5))) + i6)}}[(0, 2)](GpuReshape{4}.0, GpuFromHost.0, GpuElemwise{sub,no_inplace}.0, GpuElemwise{Composite{(i0 + sqrt(i1))}}[(0, 1)].0, GpuElemwise{Sub}[(0, 0)].0, GpuElemwise{add,no_inplace}.0, GpuReshape{4}.0)]]`     
-So it seems that I'm running out of memory. However, this does not seem to be an issue during the first 7 epochs, which is strange, as the program uses consistently the same amount of memory during this time.
+So it seems that I'm running out of memory. However, this does not seem to be an issue during the first 7 epochs, which is strange, as the program uses consistently the same amount of memory during this time.       
+      
+More useful stuff:      
+- To monitor the GPU usage, I found I could use this terminal prompt:      
+`watch -n 1 nvidia-smi`     
+This updates the nvidia-smi table of info every second. You can set your own update time, changing '1' by anything else really.     
 
 
 
