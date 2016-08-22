@@ -1,3 +1,7 @@
+## August 22nd, 2016 - implemented CNMeM and cuDNN        
+Set cnmem=.75 in .theanorc, and will see if that helps in any significant way. Also have cuDNN set up.      
+
+
 ## August 17th, 2016 - running out of memory        
       
 Have got the code up and running, and after 8 epochs of training (and about 5% of GPU usage), am getting the following error:     
