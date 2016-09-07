@@ -1,3 +1,7 @@
+## September 6th, 2016 - network up and running
+So the latest version of the code is an adaptation of François Chollet's Keras implementation of the CIFAR10 convnet. There are three versions, at the moment (from earliest to latest): `cifar10_clone`, `cifar10_2`, and `cifar10_3`. All run smoothly, but there is still space for improvement. Now we have the code actually working, we can take it from there. For info, cnmem =0.8 and cuDNN 5005 on NVIDIA TITAN X.        
+
+
 ## August 22nd, 2016 - implemented CNMeM and cuDNN        
 Set cnmem=.75 in .theanorc, and will see if that helps in any significant way. Also have cuDNN set up.      
 
