@@ -1,5 +1,6 @@
 ## September 12th, 2016 - upgraded network up and running        
-Am now running `cifar10_foo.py`, the latest version of the code. It's running 67/100 epochs and has 0.9370 accuracy, with current loss = 0.2482. I still have to fine-tune it a bit more, but this is encouraging. The learning rate is 0.003, and I could probably go lower, with even more epochs. I will see how the results turn out, after the 100 epochs. The network is quite a memory hog though, and it takes a really long time to run. I'll try and sort that out too.
+Am now running `cifar10_foo.py`, the latest version of the code. It's running 67/100 epochs and has 0.9370 accuracy, with current loss = 0.2482. I still have to fine-tune it a bit more, but this is encouraging. The learning rate is 0.003, and I could probably go lower, with even more epochs. I will see how the results turn out, after the 100 epochs. The network is quite a memory hog though, and it takes a really long time to run. I'll try and sort that out too.       
+Update: 70 epochs, and 0.9416 accuracy.
 
 ## September 6th, 2016 - network up and running
 So the latest version of the code is an adaptation of François Chollet's Keras implementation of the CIFAR10 convnet. There are three versions, at the moment (from earliest to latest): `cifar10_clone`, `cifar10_2`, and `cifar10_3`. All run smoothly, but there is still space for improvement. Now we have the code actually working, we can take it from there. For info, cnmem =0.8 and cuDNN 5005 on NVIDIA TITAN X.        
