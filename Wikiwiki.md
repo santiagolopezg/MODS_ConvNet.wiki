@@ -1,5 +1,5 @@
 ## September 12th, 2016 - spreading the good stuff        
-I've started running different versions of the code on the other available computers. I've had to install [cuDNN](http://www.pyimagesearch.com/2016/07/04/how-to-install-cuda-toolkit-and-cudnn-for-deep-learning/) (this does help) and [cnmem](https://github.com/NVIDIA/cnmem) (not sure this helps).
+I've started running different versions of the code on the other available computers. I've had to install [cuDNN](http://www.pyimagesearch.com/2016/07/04/how-to-install-cuda-toolkit-and-cudnn-for-deep-learning/) (this does help) and [cnmem](https://github.com/NVIDIA/cnmem) (not sure this helps - it also requires installing cmake first).
 
 
 ## September 12th, 2016 - upgraded network up and running        
