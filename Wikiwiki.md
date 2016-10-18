@@ -1,3 +1,6 @@
+## October 18th, 2016       
+Can't figure out what's wrong with either my code or how I'm using it with the current keras / Theano versions. To avoid more trouble, I'll be using the older versions of keras, and Theano 0.8.2, which is working ATM.
+
 ## September 12th, 2016 - spreading the good stuff        
 I've started running different versions of the code on the other available computers. I've had to install [cuDNN](http://www.pyimagesearch.com/2016/07/04/how-to-install-cuda-toolkit-and-cudnn-for-deep-learning/) (this does help) and [cnmem](https://github.com/NVIDIA/cnmem) (not sure this helps - it also requires installing cmake first).
 
