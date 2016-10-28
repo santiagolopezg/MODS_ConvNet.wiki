@@ -3,7 +3,20 @@ Using the following links as guidelines:
 + [Configuring Theano For High Performance Deep Learning](http://www.johnwittenauer.net/configuring-theano-for-high-performance-deep-learning/)   
   
 and also a few other online resources (stackoverflow, github).       
-Update 28.10.2016: I've been using this set-up successfully with Keras, and Theano as the backend. ATM, it works with the Theano 0.9.0dev1 and earlier, and Keras 1.0.3.       
+-----       
+
+Update 28.10.2016: I've been using this set-up successfully with Keras, and Theano as the backend. ATM, it works with the Theano 0.9.0dev1 and earlier, and Keras 1.0.3. To install from the commits I'm currently using:     
+ 
+keras 1.0.3 : commit 8c2a573ebfef0fce5061c611bacbcae4dd5adc73         
+
+`pip install --upgrade --no-deps git+git://github.com/fchollet/keras.git@8c2a573ebfef0fce5061c611bacbcae4dd5adc73`      
+
+theano 0.8.1 : commit feeb079222e9e47e55ce0d35beb195f2344f4075       
+
+`pip install --upgrade --no-deps git+git://github.com/Theano/Theano.git@feeb079222e9e47e55ce0d35beb195f2344f4075`      
+
+-----      
+       
 
 ### 1. Install Ubuntu (14.04)     
 
