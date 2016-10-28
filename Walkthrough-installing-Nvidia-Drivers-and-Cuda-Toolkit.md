@@ -2,7 +2,8 @@ Using the following links as guidelines:
 + [How to Setup Theano to Run on GPU on Ubuntu 14.04 with Nvidia Geforce GTX 780](http://www.chioka.in/how-to-setup-theano-to-run-on-gpu-on-ubuntu-14-04-with-nvidia-geforce-gtx-780/)     
 + [Configuring Theano For High Performance Deep Learning](http://www.johnwittenauer.net/configuring-theano-for-high-performance-deep-learning/)   
   
-and also a few other online resources (stackoverflow, github).
+and also a few other online resources (stackoverflow, github).       
+Update 28.10.2016: I've been using this set-up successfully with Keras, and Theano as the backend. ATM, it works with the Theano 0.9.0dev1 and earlier, and Keras 1.0.3.       
 
 ### 1. Install Ubuntu (14.04)     
 
