@@ -75,6 +75,11 @@ theano 0.8.1 : commit feeb079222e9e47e55ce0d35beb195f2344f4075
 `conda update conda  `  
 `conda update anaconda  `  
 `conda install pydot  `  
+     
+I think the dev version of Theano works with keras, but in case you want the version I'm currently using:     
+`pip install --upgrade --no-deps git+git://github.com/Theano/Theano.git@feeb079222e9e47e55ce0d35beb195f2344f4075`
+       
+Or, if you prefer, install it this way:
 `conda install theano`  
 `conda update theano `   
   
