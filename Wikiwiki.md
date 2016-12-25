@@ -1,3 +1,11 @@
+## December 25th, 2016 - Merry Xmas!          
+Implemented my network using the functional API, and am currently training it on the data. Stuff do to next:
+- get more data;       
+- resize original images to larger dimensions;     
+- re-train network with new data and other parameters.     
+
+           
+
 ## October 18th, 2016       
 Can't figure out what's wrong with either my code or how I'm using it with the current keras / Theano versions. To avoid more trouble, I'll be using the older versions of keras, and Theano 0.8.2, which is working ATM.
 
