@@ -34,10 +34,9 @@ Si todo va bien, estarán los archivos funcionales de keras y theano en:
 `~/{usuario}/anaconda2/lib/python2.7/site-packages/{keras o theano}/`     
 Esto es importante por que te permitirá editar los archivos `.py` de keras, e implementar tus propias funciones o modificar las funciones de keras, y tenerlas en tu environment de Anaconda. Este environment será llamado cuando entres al terminal y llames tu script python. 
     
-
-
-
-
-
-
-
+## Opcional: usar Keras     
+La forma más sencilla de ver cómo funciona Keras es de correr un ejemplo ya implementado:       
+`cd keras/examples/`     
+`python cifar10_cnn.py`    
+Esto correrá una red neuronal convolucionante sencilla sobre la base de datos de CIFAR10.      
+Para mayor información sobre la implementación de redes en Keras, referirse a [esta documentación.](https://keras.io)
