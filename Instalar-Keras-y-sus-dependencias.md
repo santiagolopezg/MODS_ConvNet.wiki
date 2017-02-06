@@ -31,10 +31,21 @@ luego, `cd keras/` y `python setup.py install`
 Si quieres actualizar Keras, puedes `cd keras/` y `git pull`, y finalmente `python setup.py install`.
        
 Si todo va bien, estarán los archivos funcionales de keras y theano en:    
-`~/{usuario}/anaconda2/lib/python2.7/site-packages/{keras o theano}/`     
+`~/{usuario}/anaconda2/lib/python2.7/site-packages/{keras y theano}/`     
 Esto es importante por que te permitirá editar los archivos `.py` de keras, e implementar tus propias funciones o modificar las funciones de keras, y tenerlas en tu environment de Anaconda. Este environment será llamado cuando entres al terminal y llames tu script python. 
     
-## Opcional: usar Keras     
+## usar Keras con el backend de Theano    
+Para usar Theano como backend, anda a tu directorio home, y busca este archivo:       
+`~/.keras/keras.json`       
+Ábrelo en nano o cualquier editor de texto, y verás algo como esto:         
+`{`
+    `"image_dim_ordering": "tf",`
+    `"epsilon": 1e-07,`
+    `"floatx": "float32",`
+    `"backend": "tensorflow"`
+`}`        
+Cambia el 'backend' a 'theano', y listo!
+           
 La forma más sencilla de ver cómo funciona Keras es de correr un ejemplo ya implementado:       
 `cd keras/examples/`     
 `python cifar10_cnn.py`    
