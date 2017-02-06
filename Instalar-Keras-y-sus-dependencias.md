@@ -44,7 +44,7 @@ Para usar Theano como backend, anda a tu directorio home, y busca este archivo:
     `"floatx": "float32",`
     `"backend": "tensorflow"`
 `}`        
-Cambia el 'backend' a 'theano', y listo!
+Cambia el 'backend' a 'theano' y 'image_dim_ordering' a 'th', y listo!
            
 La forma más sencilla de ver cómo funciona Keras es de correr un ejemplo ya implementado:       
 `cd keras/examples/`     
