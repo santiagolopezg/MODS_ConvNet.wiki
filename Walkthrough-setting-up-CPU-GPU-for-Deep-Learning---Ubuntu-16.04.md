@@ -4,7 +4,7 @@ Note: this assumes you're starting from a clean Ubuntu 16.04 install. It will in
 + NVIDIA Drivers (they're packaged with CUDA 8.0 - more on this below)
 + [CUDA 8.0](http://developer.download.nvidia.com/compute/cuda/8.0/secure/Prod2/docs/sidebar/CUDA_Installation_Guide_Linux.pdf?autho=1489003123_7dab55f4444aac84d477869eb4cf5f05&file=CUDA_Installation_Guide_Linux.pdf) + cuDNN
 + [Theano](http://deeplearning.net/software/theano/install_ubuntu.html#install-ubuntu) 
-+ Keras
++ Keras         
 ... and a few other things. I've linked documentation to these steps, and will link to other very useful posts I found. 
 
 Useful links:
