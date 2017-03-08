@@ -22,19 +22,23 @@ theano 0.8.1 : commit feeb079222e9e47e55ce0d35beb195f2344f4075
 ### 1. Install Ubuntu (14.04)     
 
 ### 2. Run the following code to get OS up to date:  
+     
 `sudo apt-get install terminator  `   
 `sudo apt-get update   `  
 `sudo apt-get upgrade    `   
 `sudo apt-get install build-essential    `   
 `sudo apt-get autoremove `     
 
-### 3. Install Git:  
+### 3. Install Git:      
+    
 `sudo apt-get install git `   
 
-### 4. Get fortran compiler:  
+### 4. Get fortran compiler:      
+     
 `sudo apt-get install gfortran`   
 
-### 5. Retrieve and build OpenBLAS:   
+### 5. Retrieve and build OpenBLAS:      
+      
 `mkdir git`  
 `cd git  `  
 `git clone https://github.com/xianyi/OpenBLAS  `  
@@ -42,7 +46,9 @@ theano 0.8.1 : commit feeb079222e9e47e55ce0d35beb195f2344f4075
 `make FC=gfortran  `  
 `sudo make PREFIX=/usr/local install`  
 
-### 6. Download Nvidia display drivers + CDA run file:   
+### 6. Download Nvidia display drivers + CUDA run file:      
+      
+ 
 `wget http://us.download.nvidia.com/XFree86/Linux-x86_64/352.63/NVIDIA-Linux-x86_64-352.63.run && wget http://developer.download.nvidia.com/compute/cuda/7.5/Prod/local_installers/cuda_7.5.18_linux.run`  
 
 ### 7. In terminal, do the following:
