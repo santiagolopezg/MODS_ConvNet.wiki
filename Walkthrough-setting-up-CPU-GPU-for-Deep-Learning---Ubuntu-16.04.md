@@ -71,3 +71,7 @@ After reboot, don't log in, and alt+control+F2:
 `sudo ./cuda-samples-linux-.run`      
 `sudo reboot`     
             
+
+
+
+
