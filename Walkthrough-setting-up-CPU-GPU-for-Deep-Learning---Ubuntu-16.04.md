@@ -63,7 +63,7 @@ After reboot, don't log in, and alt+control+F2:
 `cd path/to/.runfile`      
 `sudo chmod +x `     
 `mkdir installers`     
-sudo ./ -extract=\`pwd\`/installers (note the \`pwd\` !!!!)     
+`sudo ./ -extract=\`pwd\`/installers` ----- (note the \`pwd\` !!!!)     
 `sudo ./`        
 `sudo ./NVIDIA-Linux-x86_64-.run`      
 `modprobe nvidia`     
