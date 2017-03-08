@@ -62,7 +62,11 @@ After reboot, don't log in, and alt+control+F2:
             
 `sudo service lightdm stop `        
 `cd path/to/.runfile`      
-`sudo chmod +x `     
+`sudo chmod +x `      
+       
+or `sudo sh cuda_8.0.44_linux.run`             
+
+       
 `mkdir installers`     
 ``sudo ./ -extract=`pwd`/installers`` (note the `` `pwd` `` !!!!)     
 `sudo ./`        
