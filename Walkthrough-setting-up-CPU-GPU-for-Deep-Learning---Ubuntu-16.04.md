@@ -10,6 +10,7 @@ Note: this assumes you're starting from a clean Ubuntu 16.04 install. It will in
 Useful links:
 * [How to install CUDA toolkit and cuDNN for deep learning](http://www.pyimagesearch.com/2016/07/04/how-to-install-cuda-toolkit-and-cudnn-for-deep-learning/)
 * [Introduction to Python Deep Learning with Keras](http://machinelearningmastery.com/introduction-python-deep-learning-library-keras/)
+* [Configuring Theano For High Performance Deep Learning](http://www.johnwittenauer.net/configuring-theano-for-high-performance-deep-learning/)
              
 -----      
              
