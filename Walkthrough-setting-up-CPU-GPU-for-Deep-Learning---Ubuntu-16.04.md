@@ -16,7 +16,7 @@ Useful links:
              
 ### 1. Clean Install Ubuntu (16.04)     
 
-### 2. Run the following code to get OS up to date and install necessary packages:  
+### 2. Run the following code to get Ubuntu up to date and install useful packages:  
       
 `sudo apt-get update`        
 `sudo apt-get upgrade`          
