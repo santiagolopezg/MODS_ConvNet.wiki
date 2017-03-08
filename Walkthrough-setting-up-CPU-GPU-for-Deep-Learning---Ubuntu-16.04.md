@@ -63,11 +63,11 @@ After reboot, don't log in, and alt+control+F2:
 `cd path/to/.runfile`      
 `sudo chmod +x `     
 `mkdir installers`     
-`sudo ./ -extract=`pwd`/installers`    
-`sudo ./`    
-`sudo ./NVIDIA-Linux-x86_64-.run`
-`modprobe nvidia`
-`sudo ./cuda-linux64-rel-.run`
-`sudo ./cuda-samples-linux-.run`
-`sudo reboot`
+sudo ./ -extract=`pwd`/installers (note the ` pwd ` !!!!)     
+`sudo ./`        
+`sudo ./NVIDIA-Linux-x86_64-.run`      
+`modprobe nvidia`     
+`sudo ./cuda-linux64-rel-.run`      
+`sudo ./cuda-samples-linux-.run`      
+`sudo reboot`     
             
