@@ -132,18 +132,18 @@ Before actually installing Theano, let's configure a useful little file. `cd` to
      
 `nano .theanorc` --> in this file, you'll write the following:      
         
-`[global]        
-device = gpu          
-floatX = float32     
+`[global]`        
+`device = gpu`          
+`floatX = float32`         
          
-[blas]       
-ldflags = -L/usr/local/lib -lopenblas        
+`[blas]`       
+`ldflags = -L/usr/local/lib -lopenblas`        
           
-[nvcc]       
-fastmath = True      
+`[nvcc]`       
+`fastmath = True`      
          
-[cuda]        
-root = /usr/local/cuda-8.0/`     
+`[cuda]`        
+`root = /usr/local/cuda-8.0/`     
    
 Close the file, and then run the install command:     
      
@@ -152,6 +152,5 @@ Close the file, and then run the install command:
 
 
 ### 8. Install Keras (and configure backend)
-
 
 
