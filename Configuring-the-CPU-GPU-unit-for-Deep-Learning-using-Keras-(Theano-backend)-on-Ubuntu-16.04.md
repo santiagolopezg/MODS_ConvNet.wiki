@@ -101,13 +101,57 @@ With this done, we can now install Anaconda, and the other cool stuff!
        
 ### 6. Download and install Anaconda     
      
-Fetch the file:    
-`wget http://repo.continuum.io/archive/Anaconda2-4.3.0-Linux-x86_64.sh`
+Fetch the file:     
+    
+`wget http://repo.continuum.io/archive/Anaconda2-4.3.0-Linux-x86_64.sh`      
+     
+and install Anaconda:     
+     
+`bash Anaconda2-4.3.0-Linux-x86_64.sh` 
+      
+To use Anaconda, you'll need to either open a new terminal or reboot (if install via command line).          
+              
+Before installing Theano, we have to make sure certain packages are available and installed correctly:     
+     
+`sudo apt-get install g++ python-dev python-nose`      
+`conda update conda`      
+`conda update anaconda`      
+`conda install pydot`      
+     
+### 7. Install and configure Theano      
+     
+Now, you have a number of choices for [installing Theano](http://deeplearning.net/software/theano_versions/dev/install_ubuntu.html#install-ubuntu). You can install the latest stable version (`pip install Theano[test, doc]`); install the Bleeding-Edge dev version (`pip install --no-deps git+https://github.com/Theano/Theano.git#egg=Theano`) or install the Developer version (`git clone git://github.com/Theano/Theano.git` -> `cd Theano` -> `pip install --no-deps -e .`). Read the docs for more info about what installation best suits your needs.            
+           
+We'll stick with the bleeding-edge install. This means we'll follow the documentation:    
+    
+* Install additional packages:      
+       
+`conda install numpy scipy mkl nose sphinx pydot-ng`        
+      
+Before actually installing Theano, let's configure a useful little file. `cd` to your home directory and:        
+     
+`nano .theanorc` --> in this file, you'll write the following:      
+        
+`[global]        
+device = gpu          
+floatX = float32     
+         
+[blas]       
+ldflags = -L/usr/local/lib -lopenblas        
+          
+[nvcc]       
+fastmath = True      
+         
+[cuda]        
+root = /usr/local/cuda-8.0/`     
+   
+Close the file, and then run the install command:     
+     
+`pip install --no-deps git+https://github.com/Theano/Theano.git#egg=Theano`      
+  
 
-### 7. Install Theano
 
 ### 8. Install Keras (and configure backend)
-
 
 
 
