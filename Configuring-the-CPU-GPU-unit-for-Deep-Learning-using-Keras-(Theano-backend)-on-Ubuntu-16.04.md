@@ -1,10 +1,14 @@
-Note: this assumes you're starting from a clean Ubuntu 16.04 install. It will involve installing:
-+ Git
-+ Anaconda
-+ NVIDIA Drivers (they're packaged with CUDA 8.0 - more on this below)
-+ [CUDA 8.0](http://developer.download.nvidia.com/compute/cuda/8.0/secure/Prod2/docs/sidebar/CUDA_Installation_Guide_Linux.pdf?autho=1489003123_7dab55f4444aac84d477869eb4cf5f05&file=CUDA_Installation_Guide_Linux.pdf) + cuDNN 
-+ [Theano](http://deeplearning.net/software/theano/install_ubuntu.html#install-ubuntu) 
-+ Keras         
+Note: this assumes you're starting from a clean Ubuntu 16.04 install. It will involve installing:       
+    
+* git;
+* cuDNN v.5 (5005);
+* [CUDA 8.0](http://developer.download.nvidia.com/compute/cuda/8.0/secure/Prod2/docs/sidebar/CUDA_Installation_Guide_Linux.pdf?autho=1489003123_7dab55f4444aac84d477869eb4cf5f05&file=CUDA_Installation_Guide_Linux.pdf);
+* NVIDIA Drivers (v. 375.26); 
+* Anaconda2 4.4.7;
+* [Theano](http://deeplearning.net/software/theano/install_ubuntu.html#install-ubuntu) 
+* Theano's libgpuarray backend;
+* The latest Keras release;          
+                
 ... and a few other things. I've linked documentation to these steps, and will link to other very useful posts I found. 
 
 Useful links:
@@ -75,7 +79,8 @@ and add in the following lines:
 `#CUDA toolkit`       
 `export CUDA_HOME=/usr/local/cuda-8.0`        
 `export LD_LIBRARY_PATH=${CUDA_HOME}/lib64:$LD_LIBRARY_PATH`       
-`export PATH=${CUDA_HOME}/bin:${PATH}`       
+`export PATH=${CUDA_HOME}/bin:${PATH}`   
+`export LIBRARY_PATH=/usr/local/cuda/lib64`    
       
 To make this edit effective, we need to source the file:      
       
@@ -133,7 +138,7 @@ Before actually installing Theano, let's configure a useful little file. `cd` to
 `nano .theanorc` --> in this file, you'll write the following:      
         
 `[global]`        
-`device = gpu`          
+`device = cuda`          
 `floatX = float32`         
          
 `[blas]`       
@@ -167,42 +172,54 @@ Then, perform the installation:
 `python setup.py install`      
 `cd ..`     
 `sudo ldconfig`     
-    
-To check that Theano and the other stuff have been installed adequately, create this .py file and run it:       
+     
+I advise you to reboot at this point.       
+      
+Now, we're ready to install Keras!     
        
-`nano theano_test.py`      
-        
-`from theano import function, config, shared, sandbox  `       
-`import theano.tensor as T  `     
-`import numpy  `    
-`import time`      
-  
-`vlen = 10 * 30 * 768  # 10 x #cores x # threads per core  `     
-`iters = 1000`      
-  
-`rng = numpy.random.RandomState(22)  `    
-`x = shared(numpy.asarray(rng.rand(vlen), config.floatX))  `    
-`f = function([], T.exp(x))  `  
-`print f.maker.fgraph.toposort()  `   
-`t0 = time.time()  `  
-`for i in xrange(iters):  `  
-    `r = f()`  
-`t1 = time.time()  `  
-`print 'Looping %d times took' % iters, t1 - t0, 'seconds'  `  
-`print 'Result is', r  `  
-`if numpy.any([isinstance(x.op, T.Elemwise) for x in f.maker.fgraph.toposort()]):  `  
-    `print 'Used the cpu'`  
-`else:  `  
-    `print 'Used the gpu'`  
-       
-Reboot the computer, and run this in terminal:     
-`python theano_test.py`     
+### 8. Install Keras (and configure backend)      
    
-It should print out `Used the gpu` and a few other messages, but that's the one we're focused on.    
+To install Keras, first clone the Github master branch:    
+    
+`git clone https://github.com/fchollet/keras.git`    
+    
+Then install it:     
+  
+`cd keras`    
+`python setup.py install`     
+      
+Now, a terminal and run Python, and import Keras:      
+    
+`python`     
+`>>> import keras`     
+     
+It'll give you an error, saying that it can't find tensorflow. That is because I use Theano as a backend for Keras. It is not used as default, so unless you have Tensorflow configured, you should [switch backends](https://keras.io/backend/). To do so, change the `keras.json` config file:    
+     
+`nano ~/.keras/keras.json`    
+     
+The default looks like this:      
+      
+`{`
+`    "image_dim_ordering": "tf",`    
+`    "epsilon": 1e-07,`       
+`    "floatx": "float32",`     
+`    "backend": "tensorflow"`      
+`}`     
+    
+Change `"image_dim_ordering": "tf"` to `"image_dim_ordering": "th"`, and `"backend": "tensorflow"` to "backend": "theano"`.  Now, open a terminal and try importing Keras again. That's it! Just to recap, you now have:     
+        
+* git installed, and your account configured;
+* cuDNN v.5 (5005) installed;
+* CUDA 8.0 installed;
+* NVIDIA Drivers (v. 375.26) installed; 
+* Anaconda2 4.4.7 installed;
+* The latest Theano release installed, along with its dependencies;
+* Theano's libgpuarray backend configured;
+* The latest Keras release installed.         
+     
+All that's left is to start writing your code. I'd advise to start off by playing around with the [cool examples implemented in Keras](https://keras.io/applications/). Have fun!      
+       
+SLG    
 
 
 
-
-
-
-### 8. Install Keras (and configure backend)
