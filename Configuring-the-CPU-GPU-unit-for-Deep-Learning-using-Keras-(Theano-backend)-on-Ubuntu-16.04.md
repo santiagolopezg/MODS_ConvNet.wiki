@@ -148,9 +148,15 @@ Before actually installing Theano, let's configure a useful little file. `cd` to
 Close the file, and then run the install command:     
      
 `pip install --no-deps git+https://github.com/Theano/Theano.git#egg=Theano`      
-  
+        
+Next, we have to install the libgpuarray. We'll use the instructions found [here](http://deeplearning.net/software/libgpuarray/installation.html#step-by-step-install).      
+First, download libgpuarray:    
+   
+`git clone https://github.com/Theano/libgpuarray.git`    
+       
+   
+cd libgpuarray
 
 
 ### 8. Install Keras (and configure backend)
-
 
