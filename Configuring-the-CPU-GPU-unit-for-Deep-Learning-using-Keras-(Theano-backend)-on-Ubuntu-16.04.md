@@ -206,7 +206,7 @@ The default looks like this:
 `    "backend": "tensorflow"`      
 `}`     
     
-Change `"image_dim_ordering": "tf"` to `"image_dim_ordering": "th"`, and `"backend": "tensorflow"` to "backend": "theano"`.  Now, open a terminal and try importing Keras again. That's it! Just to recap, you now have:     
+Change `"image_dim_ordering": "tf"` to `"image_dim_ordering": "th"`, and `"backend": "tensorflow"` to `"backend": "theano"`.  Now, open a terminal and try importing Keras again. That's it! Just to recap, you now have:     
         
 * git installed, and your account configured;
 * cuDNN v.5 (5005) installed;
